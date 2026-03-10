@@ -1,0 +1,11 @@
+# Cloud Okta Estimation Pipeline — Dependencies
+# Install with: pip install -r requirements.txt
+
+torch>=2.1.0
+torchgeo>=0.6.0
+segment-geospatial[samgeo2]>=0.12.0
+groundingdino-py>=0.4.0
+transformers>=4.30.0,<5.0.0
+rasterio>=1.3.0
+numpy>=1.24.0
+Pillow>=10.0.0
